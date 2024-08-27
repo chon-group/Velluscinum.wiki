@@ -18,6 +18,13 @@ velluscinum buildAsset <filename> <Immutable:Data> <Additional:Information>
 
 ## EXAMPLE
 
+- Building an ASSET without additional informations
+    ```bash
+    velluscinum buildAsset pieceOfArt "name:Meninas;author:Diego_Velázquez;year:1656"
+    ```
+
+    ![](.imgs/CLI/buildAssetWithoutAdditional.png)
+
 - Building an ASSET with additional informations
 
     ```bash
@@ -25,10 +32,3 @@ velluscinum buildAsset <filename> <Immutable:Data> <Additional:Information>
     ```
 
     ![](.imgs/CLI/buildAsset.png)
-
-- Building an ASSET without additional informations
-    ```bash
-    velluscinum buildAsset pieceOfArt "name:Meninas;author:Diego_Velázquez;year:1656" "value_eur:25000000;owner:Bob"
-    ```
-
-    ![](.imgs/CLI/buildAssetWithoutAdditional.png)
