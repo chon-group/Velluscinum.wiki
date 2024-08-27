@@ -10,9 +10,10 @@ Creates two files with an ECDSA keyset in Base58.
 ```bash
 velluscinum buildWallet <filename>
 ```
-#### Parameters
 
-- `<filename>`: The name of the files that will storage the public and private ECDSA key.
+|Parameters|Description|
+|-|-|
+|`<filename>`|The name of the files that will storage the public and private ECDSA key.|
 
 ## EXAMPLE
 
