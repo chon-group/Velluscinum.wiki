@@ -1,4 +1,4 @@
-|[Velluscinum-CLI](Velluscinum-CLI.md)|[Wiki](../Home.md)|
+|[Velluscinum-CLI](Velluscinum-CLI.md)|[Wiki](Home.md)|
 |-------------------------| ----------------|
 
 # buildWallet
