@@ -20,6 +20,6 @@ velluscinum buildWallet <filename>
 velluscinum buildWallet bob
 ```
 
-![](.imgs/buildWallet.png)
+![](.imgs/CLI/buildWallet.png)
 
 
