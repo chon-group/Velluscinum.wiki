@@ -55,7 +55,7 @@ To install Jason-CLI on your computer, see the [APT Package for Jason CLI](https
 	.
 	```
 
-### Running Jason Project
+## Running Jason Project
 
 ```sh
 jason helloVelluscinumWithJason/helloVelluscinumWithJason.mas2j 
@@ -63,7 +63,7 @@ jason helloVelluscinumWithJason/helloVelluscinumWithJason.mas2j
 
 ![](.imgs/JASON/helloVellus.png)
 
-### Checking
+## Checking
 <details>
 <summary>The asset was registered with ID 49d3715b8b6fb34f8ba44c008d6dffe6b6cb1c34827fcec2a7099aa1ba078361  </summary>
 

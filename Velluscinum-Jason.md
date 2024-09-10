@@ -1,0 +1,43 @@
+|[Velluscinum for Jason](Velluscinum-Jason)|[Wiki](Home)|
+|-------------------------| ----------------|
+
+# Velluscinum for Jason
+
+|![](.imgs/JASON/vellusInJason.png)|
+|:-:|
+|Velluscinum for Jason is a middlware that allows cognitive agents to manipulate the [BigchainDB](https://github.com/bigchaindb/bigchaindb), the blockchain database.|
+ 
+
+## How to import?
+Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/releases/latest) into the lib folder of your Jason Project.
+
+![](.imgs/JASON/importing.png)
+
+
+## The Internal Actions provided by the Velluscinum
+|__Internal Action__|__Description__|
+|:--|---|
+|.velluscinum.buildWallet(w)| Generates a digital wallet and returns the belief +w(P,Q);|
+|.velluscinum.deployNFT(S,P,Q,I,M,b)| Registers an asset and returns the belief +b(A);|
+|.velluscinum.transferNFT(S,P,Q,A,R,M,b)| Transfer an asset and returns +b(T);|
+|.velluscinum.deployToken(S,P,Q,I,V,b)| Creates V units from an asset, returns +b(C);|
+|.velluscinum.transferToken(S,P,Q,C,R,V,b)| Transfer V units of C and returns +b(T);|
+|.velluscinum.stampTransaction(S,P,Q,T)| Stamps a transaction (T);|
+|.velluscinum.tokenBalance(S,P,Q,C,q)| Check the wallet Q and return +q(C,V).|
+
+### Where:
+- ___b___ is a belief that represents a result of an operation in DLT;
+- ___w___ is a belief that represents an agent's wallet;
+- ___q___ is a belief that represents the balance of C in the agent's wallet.
+- ___A___ is a literal that represents a indivisible asset;
+- ___C___ is a literal that represents a divisible asset;
+- ___P___ e Q are literals that represent the agent's key pair;
+- ___R___ is a literal that represents the public key of a recipient agent;
+- ___S___ is a literal that represents the address of a DLT node;
+- ___T___ is a literal that represents a transaction performed in the DTL;
+- ___V___ is a literal that represents the number of parts of a C;
+- ___I___ is a key-value array that represents the immutable data of an asset;
+- ___M___ is a key-value array representing asset or transaction metadata;
+
+## EXAMPLES
+- [Hello Velluscinum with Jason](Velluscinum-Jason-Hello)
