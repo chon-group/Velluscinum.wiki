@@ -1,5 +1,7 @@
-# Velluscinum Command Line Interface
+|[Velluscinum-CLI](Velluscinum-CLI)|[Wiki](Home)|
+|-------------------------| ----------------|
 
+# Velluscinum Command Line Interface
 
 |![](.imgs/CLI/velluscinum-CLI.png)|
 |:-:|
@@ -17,6 +19,7 @@ sudo apt install velluscinum-cli
 |__Argument__|__Description__|
 |:--|---|
 |[buildWallet](buildWallet-CLI)  |Creates a pair of files with an ECDSA keyset in Base58.|
+|[walletBalance](walletBalance-CLI) |Lists the content of a Wallet.|
 |||
 |[buildAsset](buildAsset-CLI)   |Generates a file with Data and MetaData about an ASSET.|
 |[deployNFT](deployNFT-CLI)    |Deploys a Non-Fungible-Token in the BigChainBD Network.|
