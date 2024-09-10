@@ -6,5 +6,8 @@
 |The Velluscinum Package extends the [jason-lang](https://github.com/jason-lang/jason) through integration with [BigchainDB](https://github.com/bigchaindb/bigchaindb), providing new internal actions to enable the use of digital assets to support the relationship between intelligent agents. The actions offered by the middleware are available directly to the agent's dimension. They bridge the [Multi-agent Oriented Programming (MAOP) paradigm](https://doi.org/10.1016/j.scico.2011.10.004) and the [BigchainDB communication driver](https://github.com/bigchaindb/java-bigchaindb-driver). In this way, intelligent agents can create or transfer digital assets, stamp transactions or manage their wallets on the DLT directly from their dimension.|
 
 ## See the documentation
-* [Velluscinum-CLI](Velluscinum-CLI) - you can manage wallets and tokens into BigchainDB network, directly using a Command Line Interface (CLI).
 
+|[![](.imgs/linux.png)](Velluscinum-CLI)|[![](.imgs/java.png)](https://jitpack.io/#chon-group/Velluscinum)|![](.imgs/jason.png)|![](.imgs/jacamo.png)|
+|:----:|:----:|:----:|:----:|
+|[Velluscinum-CLI](Velluscinum-CLI)| [Velluscinum-Library](https://jitpack.io/#chon-group/Velluscinum)|TODO|TODO|
+|You can manage wallets and tokens into BigchainDB network, directly using a Command Line Interface (CLI).|You can import the velluscinum library to your Java project using Gradle or Maven.|TODO|TODO|
