@@ -9,5 +9,5 @@
 
 |[![](.imgs/linux.png)](Velluscinum-CLI)|[![](.imgs/java.png)](https://jitpack.io/#chon-group/Velluscinum)|![](.imgs/jason.png)|![](.imgs/jacamo.png)|
 |:----:|:----:|:----:|:----:|
-|[Velluscinum-CLI](Velluscinum-CLI)| [Velluscinum-Library](https://jitpack.io/#chon-group/Velluscinum)|TODO|TODO|
-|You can manage wallets and tokens into BigchainDB network, directly using a Command Line Interface (CLI).|You can import the velluscinum library to your Java project using Gradle or Maven.|TODO|TODO|
+|[Velluscinum-CLI](Velluscinum-CLI)| [Velluscinum-Library](https://jitpack.io/#chon-group/Velluscinum)|[Vellusciunum for Jason](Velluscinum-Jason)|[Vellusciunum for JaCaMo](Velluscinum-JaCaMo)|
+|You can manage wallets and tokens into BigchainDB network, directly using a Command Line Interface (CLI).|You can import the velluscinum library to your Java project using Gradle or Maven.|Extends the [Jason](https://github.com/jason-lang/jason) framework, providing new internal actions to enable the use of digital assets.|Provides a package for [JaCaMo](https://github.com/jacamo-lang/jacamo) applications, with new internal actions to enable the use of digital assets.|
