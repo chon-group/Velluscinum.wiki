@@ -2,7 +2,7 @@
 |-------------------------| ----------------|
 
 # .velluscinum.tranferNFT
-Transfers an Non-Fungible-Token and returns a belief like: _b(A)_;
+Transfers a Non-Fungible-Token and returns a belief like: _b(A)_;
 
 ## DESCRIPTION
 

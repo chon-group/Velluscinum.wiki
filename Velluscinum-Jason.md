@@ -23,7 +23,7 @@ Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/
 |||
 |[deployNFT](deployNFT-Internal-Action)| Registers an asset and returns a belief.|
 |[transferNFT](transferNFT-Internal-Action)| Transfers a Non-Fungible-Token and returns a belief.|
-|.velluscinum.deployToken(S,P,Q,I,V,b)| Creates V units from an asset, returns +b(C);|
+|[deployToken](deployToken-Internal-Action)| Creates _n_ units from an asset and returns a belief.|
 |.velluscinum.transferToken(S,P,Q,C,R,V,b)| Transfer V units of C and returns +b(T);|
 |.velluscinum.stampTransaction(S,P,Q,T)| Stamps a transaction (T);|
 |.velluscinum.tokenBalance(S,P,Q,C,q)| Check the wallet Q and return +q(C,V).|
