@@ -1,7 +1,7 @@
 |[Internal Actions](Internal-Actions)|[Wiki](Home)|
 |-------------------------| ----------------|
 
-# .velluscinum.tranferNFT
+# .velluscinum.tranferToken
 Transfer _n_ units of a Token and returns a belief like; _b(T)_;
 
 ## DESCRIPTION

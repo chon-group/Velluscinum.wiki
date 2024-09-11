@@ -21,12 +21,15 @@ Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/
 |[loadWallet](loadWallet-Internal-Action)| Loads (or creates if not exists) the agent's key pair into the project folder, that represents a digital wallet, and returns a belief.|
 |[storeWallet](storeWallet-Internal-Action)| Persists a belief that represents the agent's digital wallet as a key pair into the project folder.|
 |||
+|[tokenBalance](tokenBalance-Internal-Action)| Check _units_ of a specific token into a wallet and return a belief.|
+|||
 |[deployNFT](deployNFT-Internal-Action)| Registers an asset and returns a belief.|
 |[transferNFT](transferNFT-Internal-Action)| Transfers a Non-Fungible-Token and returns a belief.|
+|||
 |[deployToken](deployToken-Internal-Action)| Creates _n_ units from an asset and returns a belief.|
-|.velluscinum.transferToken(S,P,Q,C,R,V,b)| Transfer V units of C and returns +b(T);|
+|[transferToken](transferToken-Internal-Action)| Transfer V units of C and returns +b(T);|
 |.velluscinum.stampTransaction(S,P,Q,T)| Stamps a transaction (T);|
-|.velluscinum.tokenBalance(S,P,Q,C,q)| Check the wallet Q and return +q(C,V).|
+
 
 ### Where:
 - ___b___ is a belief that represents a result of an operation in DLT;
