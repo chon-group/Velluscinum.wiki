@@ -21,7 +21,7 @@ Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/
 |[loadWallet](loadWallet-Internal-Action)| Loads (or creates if not exists) the agent's key pair into the project folder, that represents a digital wallet, and returns a belief.|
 |[storeWallet](storeWallet-Internal-Action)| Persists a belief that represents the agent's digital wallet as a key pair into the project folder.|
 |||
-|.velluscinum.deployNFT(S,P,Q,I,M,b)| Registers an asset and returns the belief +b(A);|
+|[deployNFT](deployNFT-Internal-Action)| Registers an asset and returns a belief.|
 |.velluscinum.transferNFT(S,P,Q,A,R,M,b)| Transfer an asset and returns +b(T);|
 |.velluscinum.deployToken(S,P,Q,I,V,b)| Creates V units from an asset, returns +b(C);|
 |.velluscinum.transferToken(S,P,Q,C,R,V,b)| Transfer V units of C and returns +b(T);|
