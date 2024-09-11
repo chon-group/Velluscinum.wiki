@@ -28,22 +28,9 @@ Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/
 |||
 |[deployToken](deployToken-Internal-Action)| Creates _n_ units from an asset and returns a belief.|
 |[transferToken](transferToken-Internal-Action)| Transfer V units of C and returns +b(T);|
-|.velluscinum.stampTransaction(S,P,Q,T)| Stamps a transaction (T);|
+|||
+|[stampTransaction](stampTransaction-Internal-Action)| Stamps a transaction.|
 
-
-### Where:
-- ___b___ is a belief that represents a result of an operation in DLT;
-- ___w___ is a belief that represents an agent's wallet;
-- ___q___ is a belief that represents the balance of C in the agent's wallet.
-- ___A___ is a literal that represents a indivisible asset;
-- ___C___ is a literal that represents a divisible asset;
-- ___P___ e Q are literals that represent the agent's key pair;
-- ___R___ is a literal that represents the public key of a recipient agent;
-- ___S___ is a literal that represents the address of a DLT node;
-- ___T___ is a literal that represents a transaction performed in the DTL;
-- ___V___ is a literal that represents the number of parts of a C;
-- ___I___ is a key-value array that represents the immutable data of an asset;
-- ___M___ is a key-value array representing asset or transaction metadata;
 
 ## EXAMPLES
 - [Hello Velluscinum with Jason](Velluscinum-Jason-Hello)
