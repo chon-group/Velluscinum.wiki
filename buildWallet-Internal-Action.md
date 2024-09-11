@@ -1,7 +1,7 @@
 |[Internal Actions](Internal-Actions)|[Wiki](Home)|
 |-------------------------| ----------------|
 
-# buildWallet
+# .velluscinum.buildWallet
 
 Generates a digital wallet and returns an belief like: ___w(P,Q)___;
 

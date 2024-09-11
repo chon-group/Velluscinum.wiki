@@ -17,7 +17,10 @@ Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/
 ## The Internal Actions provided by the Velluscinum
 |__Internal Action__|__Description__|
 |:--|---|
-|.velluscinum.buildWallet(w)| Generates a digital wallet and returns the belief +w(P,Q);|
+|[buildWallet](buildWallet-Internal-Action)| Generates a digital wallet and returns a belief.|
+|[loadWallet](loadWallet-Internal-Action)| Loads (or creates if not exists) the agent's key pair into the project folder, that represents a digital wallet, and returns a belief.|
+|[storeWallet](storeWallet-Internal-Action)| Persists a belief that represents the agent's digital wallet as a key pair into the project folder.|
+|||
 |.velluscinum.deployNFT(S,P,Q,I,M,b)| Registers an asset and returns the belief +b(A);|
 |.velluscinum.transferNFT(S,P,Q,A,R,M,b)| Transfer an asset and returns +b(T);|
 |.velluscinum.deployToken(S,P,Q,I,V,b)| Creates V units from an asset, returns +b(C);|
