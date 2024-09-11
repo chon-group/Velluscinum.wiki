@@ -22,7 +22,7 @@ Incluide the [latest velluscinum.jar](https://github.com/chon-group/Velluscinum/
 |[storeWallet](storeWallet-Internal-Action)| Persists a belief that represents the agent's digital wallet as a key pair into the project folder.|
 |||
 |[deployNFT](deployNFT-Internal-Action)| Registers an asset and returns a belief.|
-|.velluscinum.transferNFT(S,P,Q,A,R,M,b)| Transfer an asset and returns +b(T);|
+|[transferNFT](transferNFT-Internal-Action)| Transfers a Non-Fungible-Token and returns a belief.|
 |.velluscinum.deployToken(S,P,Q,I,V,b)| Creates V units from an asset, returns +b(C);|
 |.velluscinum.transferToken(S,P,Q,C,R,V,b)| Transfer V units of C and returns +b(T);|
 |.velluscinum.stampTransaction(S,P,Q,T)| Stamps a transaction (T);|
