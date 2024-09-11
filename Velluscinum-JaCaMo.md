@@ -5,7 +5,7 @@
 
 |![](.imgs/JACAMO/JaCaMo.png)|
 |:-:|
-|Velluscinum for Jason is a middlware that allows cognitive agents to manipulate the [BigchainDB](https://github.com/bigchaindb/bigchaindb), the blockchain database.|
+|Velluscinum for JaCaMo is a middlware that allows cognitive agents to manipulate the [BigchainDB](https://github.com/bigchaindb/bigchaindb), the blockchain database.|
  
 
 ## How to import?

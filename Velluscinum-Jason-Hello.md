@@ -1,4 +1,6 @@
-## Hello Velluscinum Example with Jason
+|[Velluscinum for Jason](Velluscinum-Jason)|[Wiki](Home)|
+|-------------------------| ----------------|
+
 To install Jason-CLI on your computer, see the [APT Package for Jason CLI](https://github.com/chon-group/dpkg-jason)
 
 
