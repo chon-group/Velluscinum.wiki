@@ -2,6 +2,9 @@
 |-------------------------| ----------------|
 
 # .velluscinum.tokenInfo
+
+<sup>(_available at velluscinum >= 24.7.23_)</sup>
+
 Retrieves the content of a Token and return a belief with a list of fields, like: _b(List)_.
 
 ## DESCRIPTION

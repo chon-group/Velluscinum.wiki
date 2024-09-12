@@ -8,8 +8,10 @@
 |[buildWallet](buildWallet-Internal-Action)| Generates a digital wallet and returns a belief.|
 |[loadWallet](loadWallet-Internal-Action)| Loads (or creates if not exists) the agent's key pair into the project folder, that represents a digital wallet, and returns a belief.|
 |[storeWallet](storeWallet-Internal-Action)| Persists a belief that represents the agent's digital wallet as a key pair into the project folder.|
+|[walletContent](walletContent-Internal-Action)|Retrieves the content of a Wallet and return a belief with a list of assets.|
 |||
 |[tokenBalance](tokenBalance-Internal-Action)| Check _units_ of a specific token into a wallet and return a belief.|
+|[tokenInfo](tokenInfo-Internal-Action)|Retrieves the content of a Token and return a belief with a list inside.|
 |||
 |[deployNFT](deployNFT-Internal-Action)| Registers an asset and returns a belief.|
 |[transferNFT](transferNFT-Internal-Action)| Transfers a Non-Fungible-Token and returns a belief.|
