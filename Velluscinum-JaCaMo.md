@@ -36,3 +36,4 @@ Include de latest Velluscinum JaCaMo Package into the .JCM project file.
 
 ## EXAMPLES
 - [Hello Velluscinum with JaCaMo](Velluscinum-JaCaMo-Hello)
+- [Chef and Glutton with JaCamo](Velluscinum-JaCaMo-Chef-and-Glutton)
