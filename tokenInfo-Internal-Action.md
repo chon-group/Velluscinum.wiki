@@ -34,14 +34,14 @@ chainServer("http://testchain.chon.group:9984/").
 
 	/* ************** Retrieving Informations from DLT ********************* */
     .velluscinum.tokenInfo(S,A,all,content); 		/* ALL fields */
-//	.velluscinum.tokenInfo(S,A,data,content); 		/* only immutable fields */
+//	.velluscinum.tokenInfo(S,A,data,content); 	/* only immutable fields */
 //	.velluscinum.tokenInfo(S,A,metadata,content); 	/* last mutable fields */
 	.wait(content(Content));
 
 	.print("The content of ",A," is:");
 	/* **************Searching data into the digital asset********************* */
 	!findContent("*",set(Content)); /* all FIELDs in Asset data */
-//	!findContent("ka",set(Content)); 	/* a specific FIELD in Asset data */
+//	!findContent("ka",set(Content));/* a specific FIELD in Asset data */
 .
 
 
@@ -49,29 +49,8 @@ chainServer("http://testchain.chon.group:9984/").
     !compare(Wanted,Head,set(Tail));
     !findContent(Wanted,set(Tail)).
 
-+!compare(Wanted,[Key,Value],set(V)): (Wanted  == Key) | (Wanted == "*") <- 
-    .print("key: ", Key, " value: ", Value);
-    /*
-        TODO
-
-    */
-.
-
--!compare(Wanted,[Key,Value]    ,set(V)) <- 
-	.print("The key ",Key, " is not a ",Wanted)
-.
-
--!findContent(Wanted,set([   ])) 
- //   <- .print("End of List.")
-.
-.
-
-
-+!findContent(Wanted,set([Head|Tail])) <- 
-    !compare(Wanted,Head,set(Tail));
-    !findContent(Wanted,set(Tail)).
-
-+!compare(Wanted,[Key,Value],set(V)): (Wanted  == Key) | (Wanted == "*") <- 
++!compare(Wanted,[Key,Value],set(V)): 
+(Wanted  == Key) | (Wanted == "*") <- 
     .print("key: ", Key, " value: ", Value);
     /*
         TODO
