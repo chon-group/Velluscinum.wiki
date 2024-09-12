@@ -2,6 +2,10 @@
 |:-:|
 |Velluscinum presents a Multi-agent Systems (MAS) approach that can use digital assets as a factor of agreement in the relationship between cognitive agents using the Belief-Desire-Intention (BDI) model. Adopting Distributed Ledger Technologies (DLT) technologies in MAS can facilitate the agreement between agents, taking what is registered in the Ledger as accurate, and also can be helpful to manage trust relationships, open MAS, and distributed scenarios. The actions offered by the middleware are available directly to the agent's dimension. They bridge the [Multi-agent Oriented Programming (MAOP) paradigm](https://doi.org/10.1016/j.scico.2011.10.004) and the [BigchainDB communication driver](https://github.com/bigchaindb/java-bigchaindb-driver). In this way, intelligent agents can create or transfer digital assets, stamp transactions or manage their wallets on the DLT directly from their dimension.|
 
+## Demonstration
+A video demonstration is [available at Youtbe](https://www.youtube.com/watch?v=qbAU3yD_YhU).
+[![](.imgs/cover-demo.png)](https://www.youtube.com/watch?v=qbAU3yD_YhU)
+
 ## See the documentation
 
 |[![](.imgs/linux.png)](Velluscinum-CLI)|[![](.imgs/java.png)](https://jitpack.io/#chon-group/Velluscinum)|[![](.imgs/jason.png)](Velluscinum-Jason)|[![](.imgs/jacamo.png)](Velluscinum-JaCaMo)|

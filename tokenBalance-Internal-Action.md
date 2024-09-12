@@ -13,7 +13,7 @@ Check _units_ of a specific token into a wallet and return a belief like: _q(C,V
 |Parameters|Description|
 |-|-|
 |`q`|It's a belief that represents the balance of C in the agent's wallet.|
-|`C`|It's a literal that represents a divisible asset;
+|`C`|It's a literal that represents a divisible asset.|
 |`P`|It's a literal that represents the agent's private key.|
 |`Q`|It's a literal that represents the agent's public key.|
 |`S`|It's a literal that represents the address of a DLT node.|
