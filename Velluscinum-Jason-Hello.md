@@ -12,7 +12,7 @@ To install Jason-CLI on your computer, see the [APT Package for Jason CLI](https
 
 2) Create a directory ___lib___ in the project folder and download the [latest velluscinum.jar file](https://github.com/chon-group/Velluscinum/releases/latest) into this directory, using the command below:
 	```
-	wget https://github.com/chon-group/Velluscinum/releases/latest/download/velluscinum.jar -P helloVelluscinumWithJason/lib/
+	wget https://github.com/chon-group/Velluscinum/releases/latest/download/VelluscinumMiddleware.jar -P helloVelluscinumWithJason/lib/
 	```
 
 3) Edit the agent file __helloVelluscinumWithJason/src/agt/bob.asl__, including the content below:
